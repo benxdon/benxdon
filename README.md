@@ -1,16 +1,10 @@
-# Hi there, I am Brandon 👋
-Second going Third year at HKU, working across the stack from ML down to machine. I am most comfortable when I'm building something end-to-end understanding what's underneath.
+# Hey there, I'm Brandon 👋
 
-**What I'm into:**
-- ML / data systems - RAG pipelines, forecasting + optimization, LLM tooling
-- Systems - currently I am working through CS:App and building compilor in Go
-- Linux systems, I run Arch + a simple home-lab 
+I build stuff. Check it out if you like :)
 
-**Something I've built:**
-- planopt: production planning, LightGBM + linear-programming optimization, with LLM chat interface
-- du: a RAG agent that summarizes inbox into daily ingests (ChromaDB)
-- Khiet Order System: an order system for my friend bakery (Flask)
+- **planopt**: production planning with LightGBM forecasting + linear-programming optimisation, with an LLM chat interface
+- **mysh**: a Unix shell written from scratch in C
+- **inbox-digest**: a RAG agent that turns my inbox into a daily digest
+- **Khiet Order System**: an order system for a friend's bakery
 
-**Now:** Systems fundamentals (C, CS:App), a Go compiler, and planning to understand more about systems engineering.
-
-You can find more information about me on my website: [benxdon.com](https://benxdon.com)
+More at [benxdon.com](https://benxdon.com)
